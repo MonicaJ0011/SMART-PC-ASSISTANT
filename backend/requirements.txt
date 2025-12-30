@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+keyboard
+pyautogui
+pillow
+requests
+python-multipart
+pytest
+pygetwindow
+pyperclip
